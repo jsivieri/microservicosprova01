@@ -1,0 +1,7 @@
+br\ifmt\shoppingapi\ShoppingApiApplication.class
+br\ifmt\shoppingapi\services\ShopService.class
+br\ifmt\shoppingapi\repositories\ShopRepository.class
+br\ifmt\shoppingapi\repositories\InMemoryShopRepository.class
+br\ifmt\shoppingapi\model\Item.class
+br\ifmt\shoppingapi\controller\ShoppingController.class
+br\ifmt\shoppingapi\model\Shop.class

@@ -1,0 +1,13 @@
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\controller\CategoryController.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\controller\ProductController.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\model\Category.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\model\dto\CategoryDTO.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\model\dto\ProductDTO.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\model\Product.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\ProductApiApplication.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\repositories\CategoryRepository.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\repositories\InMemoryCategoryRepository.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\repositories\InMemoryProductRepository.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\repositories\ProductRepository.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\services\CategoryService.java
+C:\Users\JOAO\Desktop\IFTM\202502\MICROSERVICOS\provapratica\product-api\src\main\java\br\ifmt\productapi\services\ProductService.java
